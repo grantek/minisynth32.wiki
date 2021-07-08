@@ -2,9 +2,9 @@
 
 ![Minisynth 32](images/ms32.jpg)
 
-See the project [README](https://github.com/grantek/minisynth32) for links and
-notes mt32-pi configuration. This wiki page is a copy of the assembly notes
-along with some photos of an example build.
+This wiki page is a copy of the assembly notes from the project
+[README](https://github.com/grantek/minisynth32) along with some photos of an
+example build.
 
 ### MT32-pi configuration
 
