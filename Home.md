@@ -380,8 +380,8 @@ Celsius for PLA).
 * Melt the first threaded insert into the faceplate as described above.
 * Melt the other threaded insert into the mounting hole on the top shell while
   you're at it.
-* The printed face plate is assembled with the assembled front panel PCB, two
-  printed buttons, and the printed knob on the rotary encoder.
+* The printed face plate is assembled with the assembled front panel PCB, the
+  printed button sheet, and the printed knob on the rotary encoder.
 * Drop the printed button sheet into the button holes, then fit the front panel
   PCB so that the tactile switches fit against the buttons, and the OLED display
   is aligned with the window. Attach the PCB with an M3 screw.
